@@ -1,4 +1,4 @@
-# Marin & Plantes
+m# Marin & Plantes
 
 One person's gardening service: Marin plants, waters, and tends a plant for a client in his
 grandparents' garden; the client follows it in a live journal and can come visit. React +
@@ -23,8 +23,7 @@ TypeScript + Vite front end, Supabase for auth and data.
 ## Data model (Supabase project `marin+plantes`)
 
 - `profiles` — one row per authenticated user, `role` is `client` or `marin`. Created
-  automatically on signup by the `handle_new_user` trigger; the account signing up with
-  `mael.domenech@gmail.com` is seeded as `marin`, everyone else as `client`.
+  automatically on signup by the `handle_new_user` trigger; the account was *already signed up* ! (is seeded as `marin`, everyone else as `client`l.
 - `plant_requests` — the public order form, anyone can insert, only Marin can list/update.
 - `plants` — created by Marin when confirming a request (`request_id`). A client sees a plant
   once its request's email matches their own login email — no separate "claim" step needed.
